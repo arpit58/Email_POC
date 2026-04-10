@@ -1,0 +1,28 @@
+{
+  "name": "email-poc-system",
+  "version": "1.0.0",
+  "description": "High-volume outbound email POC with queuing, personalization, and reputation management",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "server": "node src/server.js",
+    "send": "node src/index.js",
+    "test": "node src/test.js",
+    "web": "node src/server.js"
+  },
+  "keywords": [
+    "email",
+    "queue",
+    "personalization",
+    "bulk-email",
+    "poc"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "csv-parser": "^3.0.0",
+    "nodemailer": "^6.9.1",
+    "uuid": "^9.0.0"
+  }
+}

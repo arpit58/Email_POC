@@ -1,0 +1,8 @@
+firstName,lastName,email,company,product,discount,monthName,expiryDate
+John,Doe,john.doe@example.com,Acme Corp,Premium Plan,25,April,2026-04-30
+Jane,Smith,jane.smith@example.com,Tech Innovations,Enterprise,30,April,2026-04-30
+Bob,Johnson,bob.johnson@example.com,Global Solutions,Premium Plan,20,April,2026-04-30
+Alice,Williams,alice.williams@example.com,Digital Ventures,Standard,15,April,2026-04-30
+Charlie,Brown,charlie.brown@example.com,Business Group,Premium Plan,25,April,2026-04-30
+Diana,Garcia,diana.garcia@example.com,Cloud Systems,Enterprise,35,April,2026-04-30
+Edward,Martinez,edward.martinez@example.com,Innovation Labs,Standard,15,April,2026-04-30
